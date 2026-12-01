@@ -43,7 +43,7 @@ class DatabaseSeeder extends Seeder
 
         // Usuario de Marcelo (comerciante)
         $testUser = User::firstOrCreate(
-            ['email' => 'marcel@berisso.com'],
+            ['email' => 'marcelo@berisso.com'],
             [
                 'name' => 'Marcelo',
                 'password' => bcrypt('marcelo123'),
