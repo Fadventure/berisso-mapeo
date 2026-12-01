@@ -78,8 +78,8 @@ class BusinessController extends Controller
             'email_lugar' => 'nullable|email|max:255',
             'facebook' => 'nullable|url|max:255', 
             'instagram' => 'nullable|url|max:255',
-            'main_image' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:2048',
-            'gallery_images.*' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:2048',
+            'main_image' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:5120',
+            'gallery_images.*' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:5120',
         ]);
     
     // ==========================================
@@ -158,7 +158,7 @@ class BusinessController extends Controller
         }
 
         return redirect()->route('home')->with('success', $message);
-    }
+    }   
 
     // ==========================================
     // MÉTODOS PARA EDITAR NEGOCIOS

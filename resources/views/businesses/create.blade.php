@@ -226,7 +226,7 @@
                     <label class="block text-sm font-medium text-marron-oscuro mb-1">Subir imagen</label>
                     <input type="file" name="main_image" accept="image/jpeg,image/png,image/jpg,image/gif"
                         class="w-full rounded-2xl border border-marron-claro bg-piel px-4 py-3 text-sm text-marron file:mr-3 file:rounded-xl file:border-0 file:bg-marron-claro file:px-4 file:py-2 file:text-sm file:font-semibold file:text-marron-oscuro hover:file:bg-marron-medio hover:file:text-white">
-                    <p class="text-xs text-marron/60 mt-1">Formatos: JPG, PNG, GIF (máx. 2MB)</p>
+                    <p class="text-xs text-marron/60 mt-1">Formatos: JPG, PNG, GIF (máx. 5MB)</p>
                     @error('main_image')
                         <p class="mt-2 text-sm text-red-600">{{ $message }}</p>
                     @enderror
